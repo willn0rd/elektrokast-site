@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Elektrokast</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Elektrokast official site" />
+    <meta name="author" content="Mateusz Warszawski" />
+    <meta property="og:title" content="Elektrokast" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="shortcut icon" href="../pictures/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <div class="main-wrapper__navigation">
+            <div class="navigation-logo"><img src="../pictures/logo.gif"></div>
+            <div class="navigation-panel">
+                <ul class="navigation-panel__list">
+                    <li><a target="_blank" href='https://www.instagram.com/elektrokast/'><i class="fab fa-instagram"></i></a></li>
+                    <li><a target="_blank" href='https://www.facebook.com/Elektrokast-106487025171224'><i class="fab fa-facebook"></i></a></li>
+                    <li><a target="_blank" href='https://www.linkedin.com/in/franek-rojewski-52152a1b3/'><i class="fab fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="main-wrapper__about">
+
+            <div class="about__description">
+                <p class="text">Nic tak nie napędza pracy jak pasja - a naszą pasją jest prąd. Od lat poszerzamy swoją wiedzę z zakresu instalacji elektrycznych i teletechnicznych. Uwielbiamy nowe i świeże rozwiązania! Nasi klienci moga cieszyć się pełnym wsparciem technicznym. Pełne zaangażowanie w nasze projekty zawsze przyczynia się do ich sukcesu. Jesteś zainteresowany naszą ofertą? A może masz do nas zapytanie odnośnie zakresu i ceny naszej pracy? Zadzwoń do nas lub wyślij maila. </p>
+            </div>
+            <div class="about__slideshow">
+                <img class="slide" src="../pictures/electric-gafb5521a5_1280.jpg">
+                <img class="slide" src="../pictures/electrician-g90161770c_1280.jpg">
+                <img class="slide" src="../pictures/electrician-g842534f36_1280.jpg">
+            </div>
+        </div>
+
+        <div class="main-wrapper__information">
+            <div class="information-block one">
+                <h2>Montaż oświetlenia</h2>
+                <p>Chcesz dodać trochę światła na hali i potrzebujesz pomocy fachowca przy montażu oświetlenia? Nasi sprawdzeni specjaliści chętnie Ci w tym pomogą.</p>
+            </div>
+            <div class="information-block two">
+                <h2>Montaż kamer CCTV</h2>
+                <p>Nasze innowacyjne rozwiązania w kwestii bezpieczeństwa pozwalają obniżyć koszty ochrony dużych obiektów nawet o 50%, jednocześnie zwiększając bezpieczeństwo poprzez instalowanie elektronicznych systemów nadzoru, kontroli dostępu, a także dostarczanie rozwiązań związanych z automatyzacją obiektów, w tym zdalnym zarządzaniem obiektami.</p>
+            </div>
+            <div class="information-block three">
+                <h2>Instalacje elektryczne w domach jednorodzinnych</h2>
+                <p>Od dziesiątków lat prąd w domu to standard. Tak się do tego przyzwyczailiśmy, że na działanie instalacji elektrycznej zwracamy uwagę głównie w razie braku prądu lub awarii. Jednak wbrew pozorom w ciągu ostatnich 20-30 lat domowe instalacje elektryczne zmieniły się diametralnie. Nasi pracownicy świetnie zdają sobie z tego sprawę, dzięki czemu jesteśmy specjalistami w tym fachu.</p>
+            </div>
+            <div class="information-block four">
+                <h2>Instalacje elektryczne w domkach letniskowych</h2>
+                <p>Chciałbyś w swoim domku letniskowym posiadać instalację elektryczną? Z nami jest to możliwe! </p>
+            </div>
+        </div>
+
+        <div class="main-wrapper__footer">
+            <div class="footer__content">
+                <h2>KONTAKT</h2>
+                <p>
+                    nr tel. +48 881 461 066<br />
+                    e-mail: elektrokastfr@gmail.com<br />
+                </p>
+
+                <div class="author">
+                    <p>2021 Mateusz Warszawski</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        var slideIndex = 0;
+        carousel();
+
+        function carousel() {
+        var i;
+        var x = document.getElementsByClassName("slide");
+        for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+        }
+        slideIndex++;
+        if (slideIndex > x.length) {slideIndex = 1}
+        x[slideIndex-1].style.display = "block";
+        setTimeout(carousel, 5000);
+        }
+    </script>
+</body>
+
+</html>

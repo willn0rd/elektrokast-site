@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@500&display=swap');
+
+body{
+    background-image: url('../pictures/background.png');
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    z-index: 2;
+}
+
+li{
+    flex-direction: row;
+    height: auto;
+    width: auto;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    margin: 0 3vw 0 3vw;
+}
+
+li a{
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 4vh;
+    width: 4vw;
+    height: 4vw;
+    border-radius: 10px;
+}
+
+li a i{
+    color: black;
+    background: white;
+}
+
+p, h2{
+    font-size: 1vw;
+    font-family: 'Work Sans', sans-serif;
+}
+
+h2{
+    font-size: 2vw;
+}
+
+.fa-instagram:hover{
+    background: #d6249f;
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
+    transition: .4s all ease;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.fa-facebook:hover{
+    color: #4267B2;
+    transition: .1s all ease;
+}
+
+.fa-linkedin:hover{
+    color: #2867B2;
+    transition: .1s all ease;
+}
+
+.main-wrapper__navigation{
+    padding: 1.2vh 0 1.2vh 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: auto;
+    background: white;
+    position: relative;
+}
+
+.navigation-logo{
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.navigation-logo img{
+    width: 25vw;
+    height: auto;
+}
+
+.main-wrapper__about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3vw;
+    position: relative;
+    width: 100vw;
+    height: auto;
+}
+
+.slide{
+    height: 61vh;
+    width: auto;
+    border-radius: 5%;
+}
+
+.about__description{
+    width: 40vw;
+    height: auto;
+    background: white;
+    border-radius: 10px;
+    padding: 1vw;
+    margin-right: 2vw;
+    box-shadow: 5px 5px 4px grey;
+}
+
+.main-wrapper__information{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 3vw;
+}
+
+.information-block{
+    width: 50%;
+    height: 30vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one p, .one h2, .four p, .four h2{
+    color: black;
+    z-index: 2;
+    margin: 3vw;
+    box-sizing: border-box;
+}
+
+.two p, .two h2, .three p, .three h2{
+    color: white;
+    z-index: 2;
+    margin: 3vw;
+    box-sizing: border-box;
+}
+
+.one{
+    background-image: url('../pictures/cables-gda9159e99_1280.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.one:after{
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.two{
+    background-image: url('../pictures/electrician-g235c906b5_1280.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.two:after{
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.three{
+    background-image: url('../pictures/electrician-ge321526ec_1280.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.three:after{
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.four{
+    background-image: url('../pictures/tool-g748a9720b_1280.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.four:after{
+    position: absolute;
+    content: " ";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.main-wrapper__footer{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    background-color: #000000;
+    background-image: linear-gradient(315deg, #000000 0%, #ffffff 74%);
+}
+
+.main-wrapper__footer p, .main-wrapper__footer h2{
+    margin: 2vw;
+    color: #000;
+}
+
+.author p{
+    font-size: 12px;
+    text-align: right;
+}
